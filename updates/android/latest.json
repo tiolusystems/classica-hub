@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "stable",
-  "versionCode": 10,
-  "versionName": "0.1.9-rc1",
-  "apkUrl": "https://github.com/tiolusystems/classica-hub/releases/download/android-v0.1.9-rc1/Classica-Android-0.1.9-rc1.apk",
-  "sha256": "cb149ecbac6f6ea42f5f66f1ad128b8db9b9ee99ac3d9d291ed64349c4ab4597",
-  "sizeBytes": 130411685,
-  "notes": "Nova opção Limpar fila e histórico: remove registros concluídos, falhos e pendentes, preserva downloads em andamento e todos os arquivos já salvos."
+  "versionCode": 11,
+  "versionName": "0.1.10-rc1",
+  "apkUrl": "https://github.com/tiolusystems/classica-hub/releases/download/android-v0.1.10-rc1/Classica-Android-0.1.10-rc1.apk",
+  "sha256": "33709db0d31a46095bd7c928d337c2ea4755d6ed684ab1a850d1a89c971bb7d3",
+  "sizeBytes": 130415781,
+  "notes": "Corrige falsos erros de faixa de mídia vazia ou incompleta em downloads do X com timestamps negativos. Permite Tentar em MP4 após falha no modo melhor formato, preservando a qualidade selecionada."
 }
